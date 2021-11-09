@@ -24,9 +24,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'REDACTED_SECRET'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
-ALLOWED_HOSTS = ['https://prod-dis.herokuapp.com']
+ALLOWED_HOSTS = ['https://prod-dis.herokuapp.com/']
 
 
 # Application definition
